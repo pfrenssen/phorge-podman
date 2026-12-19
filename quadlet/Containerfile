@@ -1,7 +1,7 @@
 # The base image, pinned by digest: podman ignores the tag when a digest is
 # given. The workflow follow-stable.yml moves the digest to the current image of
 # the tag.
-FROM docker.io/library/php:8.4-fpm@sha256:9effa469f2d193586a062b3f070244d0758e4739c5c60eb60493f0fbe1461eb9
+FROM docker.io/library/php:8.4-fpm@sha256:4033c90ce924bf879348d7695899590c011c71a437996da30508816f1cfa561c
 
 # The commits of github.com/phorgeit/phorge and github.com/phorgeit/arcanist.
 # The workflow follow-stable.yml moves both to the heads of the stable branches.
